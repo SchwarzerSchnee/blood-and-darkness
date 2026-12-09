@@ -1,5 +1,4 @@
 import react from '@vitejs/plugin-react'
-import { text } from 'node:stream/consumers'
 import { defineConfig } from 'vitest/config'
 
 // https://vite.dev/config/
