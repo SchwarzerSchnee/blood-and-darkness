@@ -1,0 +1,18 @@
+//This file is used for Cloudflare deployment with previews. May or may not be needed anymore when moving to a different hosting solution.
+{
+  //Name of the Cloudflare worker:
+  "name": "blood-and-darkness",
+  //Start date to track:
+  "compatibility_date": "2026-12-12",
+  //Activates preview URLs for deployment:
+  "preview_urls": true,
+  //Config for static assets:
+  "assets": {
+    //Location:
+    "directory": "./dist",
+    //For handling React routing:
+    "not_found_handling": "single-page-application"
+  },
+  //Empty object needed to enable previews correctly:
+  "previews": {}
+}
