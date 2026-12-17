@@ -1,12 +1,8 @@
-import { describe, expect, it, afterEach } from 'vitest'
-import { render, screen, cleanup } from '@testing-library/react'
+import { describe, expect, it } from 'vitest'
+import { render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import { navigationItems } from '../navigation/items'
 import { MobileHome } from './MobileHome'
-
-afterEach(() => {
-  cleanup()
-})
 
 describe('MobileHome', () => {
   it('renders all navigation items as links', () => {
