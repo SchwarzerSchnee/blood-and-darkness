@@ -42,14 +42,14 @@ describe('useIsMobile', () => {
     let changeListener: ((event: MediaQueryListEvent) => void) | undefined
 
     vi.stubGlobal(
-        'matchMedia',
-        vi.fn().mockReturnValue({
+     'matchMedia',
+      vi.fn().mockReturnValue({
         matches: false,
         addEventListener: vi.fn((_event, listener) => {
             changeListener = listener
         }),
         removeEventListener: vi.fn(),
-        }),
+     }),
     )
 
     const { result } = renderHook(() => useIsMobile())
@@ -67,12 +67,12 @@ describe('useIsMobile', () => {
     const removeEventListener = vi.fn()
 
     vi.stubGlobal(
-        'matchMedia',
-        vi.fn().mockReturnValue({
+      'matchMedia',
+      vi.fn().mockReturnValue({
         matches: false,
         addEventListener: vi.fn(),
         removeEventListener,
-        }),
+      }),
     )
 
     const { unmount } = renderHook(() => useIsMobile())

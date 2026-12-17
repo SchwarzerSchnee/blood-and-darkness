@@ -5,5 +5,11 @@ interface MobileLayoutProps {
 }
 
 export function MobileLayout({ children }: MobileLayoutProps) {
-  return <div>{children}</div>
+  return (
+    <div data-layout='mobile'>
+      <main>
+        {children}
+      </main>
+    </div>
+  )
 }

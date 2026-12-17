@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { render, screen } from '@testing-library/react'
-import { MemoryRouter } from 'react-router'
+import { MemoryRouter, Route, Routes } from 'react-router'
 import { ResponsiveLayout } from './ResponsiveLayout'
 
 describe('ResponsiveLayout', () => {
@@ -20,10 +20,11 @@ describe('ResponsiveLayout', () => {
 
     render(
       <MemoryRouter>
-        <ResponsiveLayout
-          desktop={<div>Desktop content</div>}
-          mobile={<div>Mobile content</div>}
-        />
+        <Routes>
+            <Route element={<ResponsiveLayout />}>
+                <Route index element={<div>Desktop content</div>} />
+            </Route>
+        </Routes>
       </MemoryRouter>,
     )
 
@@ -47,10 +48,11 @@ describe('ResponsiveLayout', () => {
 
     render(
       <MemoryRouter>
-        <ResponsiveLayout
-          desktop={<div>Desktop content</div>}
-          mobile={<div>Mobile content</div>}
-        />
+        <Routes>
+            <Route element={<ResponsiveLayout />}>
+                <Route index element={<div>Mobile content</div>} />
+            </Route>
+        </Routes>
       </MemoryRouter>,
     )
 

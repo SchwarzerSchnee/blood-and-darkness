@@ -1,12 +1,16 @@
-
 import { Navigate, Route, Routes } from 'react-router'
-import { Home } from './pages/Home'
+import { ResponsiveLayout } from './layout/ResponsiveLayout'
+import { ResponsiveHome } from './pages/ResponsiveHome'
 
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="*" element={<Navigate to="/" replace />} />
+      <Route element={<ResponsiveLayout />}>
+        <Route index element={<ResponsiveHome />} />
+        {/* More routes will go here */}
+      </Route>
+
+      <Route path='*' element={<Navigate to='/' replace />} />
     </Routes>
   )
 }

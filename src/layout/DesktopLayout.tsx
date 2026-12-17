@@ -7,9 +7,13 @@ interface DesktopLayoutProps {
 
 export function DesktopLayout({ children }: DesktopLayoutProps) {
   return (
-    <div>
-      <DesktopSidebar />
-      {children}
+    <div data-layout='desktop'>
+      <aside>
+        <DesktopSidebar />
+      </aside>
+      <main>
+        {children}
+      </main>
     </div>
   )
 }
