@@ -1,4 +1,18 @@
-import { useState } from 'react'
+
+import { Navigate, Route, Routes } from 'react-router'
+import { Home } from './pages/Home'
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
+  )
+}
+
+
+/*import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -122,4 +136,4 @@ function App() {
   )
 }
 
-export default App
+export default App*/
