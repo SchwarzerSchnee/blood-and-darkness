@@ -4,7 +4,7 @@ import { navigationItems } from './items'
 describe('navigationItems', () => {
   it('contains Home as the first navigation item', () => {
     expect(navigationItems[0]).toEqual({
-      label: 'Home',
+      label: 'navigation.home',
       path: '/',
     })
   })

@@ -1,10 +1,12 @@
+import type { ParseKeys } from 'i18next';
+
 export interface NavigationItem {
-  label: string;
+  label: ParseKeys<'common'>;
   path: string;
 }
 
 export const navigationItems: NavigationItem[] = [
-  { label: "Home", path: "/" },
-  { label: "Hades", path: "/hades/companion" },
-  { label: "Hades II", path: "/hades2/companion" },
+  { label: 'navigation.home', path: '/' },
+  { label: 'navigation.hades', path: '/hades/companion' },
+  { label: 'navigation.hades2', path: '/hades2/companion' },
 ];
