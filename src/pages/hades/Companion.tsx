@@ -1,8 +1,11 @@
+import { useTranslation } from 'react-i18next';
+
 export function HadesCompanion() {
+  const { t } = useTranslation('common');
   return (
     <>
-      <h1>Blood and Darkness</h1>
-      <p>In the name of Hades the first: Olympus, I accept this message!</p>
+      <h1>{t('app.name')}</h1>
+      <p>{t('app.description')}</p>
     </>
   )
 }
