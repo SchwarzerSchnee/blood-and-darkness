@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { render, screen, } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
+import i18n from '../i18n'
+
 import { navigationItems } from '../navigation/items'
 import { DesktopSidebar } from './DesktopSidebar'
 
@@ -14,7 +16,7 @@ describe('DesktopSidebar', () => {
 
     for (const item of navigationItems) {
         expect(
-            screen.getByRole('link', {name: item.label}),
+            screen.getByRole('link', {name: i18n.t(item.label)}),
         ).toBeInTheDocument()
     }
   })
@@ -28,7 +30,7 @@ describe('DesktopSidebar', () => {
 
     for (const item of navigationItems) {
         expect(
-            screen.getByRole('link', {name: item.label}),
+            screen.getByRole('link', {name: i18n.t(item.label)}),
         ).toHaveAttribute('href', item.path)
     }
   })

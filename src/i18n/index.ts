@@ -26,12 +26,14 @@ for (const [path, translations] of Object.entries(translationFiles)) {
   resources[locale][namespace] = translations;
 }
 
-i18n
+const isTest = import.meta.env.MODE === 'test';
+
+export const i18nReady = i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     resources,
-    //lng: 'en',
+    lng: isTest ? 'en' : undefined,
     fallbackLng: 'en',
     supportedLngs: ['en', 'de'],
     defaultNS: 'common',
