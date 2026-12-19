@@ -1,5 +1,6 @@
 import i18n, { type Resource } from 'i18next';
 import { initReactI18next } from 'react-i18next';
+import LanguageDetector from 'i18next-browser-languagedetector';
 
 const translationFiles = import.meta.glob<Resource[string][string]>(
   './locales/*/*.json',
@@ -26,11 +27,13 @@ for (const [path, translations] of Object.entries(translationFiles)) {
 }
 
 i18n
+  .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     resources,
-    lng: 'en',
+    //lng: 'en',
     fallbackLng: 'en',
+    supportedLngs: ['en', 'de'],
     defaultNS: 'common',
     ns: Object.keys(resources.en ?? {}),
     interpolation: {
