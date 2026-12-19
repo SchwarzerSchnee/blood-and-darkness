@@ -1,4 +1,25 @@
-import { useState } from 'react'
+import { Navigate, Route, Routes } from 'react-router'
+import { ResponsiveLayout } from './layout/ResponsiveLayout'
+import { ResponsiveHome } from './pages/ResponsiveHome'
+import { HadesCompanion } from './pages/hades/Companion'
+import { Hades2Companion } from './pages/hades2/Companion'
+
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<ResponsiveLayout />}>
+        <Route index element={<ResponsiveHome />} />
+        <Route path='hades/companion' element={<HadesCompanion />} />
+        <Route path='hades2/companion' element={<Hades2Companion />} />
+      </Route>
+
+      <Route path='*' element={<Navigate to='/' replace />} />
+    </Routes>
+  )
+}
+
+
+/*import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -122,4 +143,4 @@ function App() {
   )
 }
 
-export default App
+export default App*/
