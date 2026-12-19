@@ -4,15 +4,15 @@ import { useTranslation } from 'react-i18next';
 import { navigationItems } from '../navigation/items'
 
 export function MobileHome() {
-  const { t } = useTranslation('common');
+  const { t: tCommon } = useTranslation('common');
 
   return (
-    <nav aria-label={t('navigation.aria-label')}>
+    <nav aria-label={tCommon('navigation.ariaLabel')}>
       <ul>
         {navigationItems.map((item) => (
           <li key={item.path}>
             <NavLink to={item.path}>
-              {t(item.label)}
+              {tCommon(item.label)}
             </NavLink>
           </li>
         ))}

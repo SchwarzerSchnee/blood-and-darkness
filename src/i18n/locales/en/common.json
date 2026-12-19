@@ -4,7 +4,7 @@
     "description": "In the name of Hades: Olympus, I accept this message!"
   },
   "navigation": {
-    "aria-label": "Main navigation",
+    "ariaLabel": "Main navigation",
     "home": "Home",
     "hades": "Hades",
     "hades2": "Hades II"
