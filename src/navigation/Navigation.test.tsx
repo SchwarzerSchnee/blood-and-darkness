@@ -4,13 +4,13 @@ import { MemoryRouter } from 'react-router'
 import i18n from '../i18n'
 
 import { navigationItems } from '../navigation/items'
-import { DesktopSidebar } from './DesktopSidebar'
+import { Navigation } from './Navigation'
 
-describe('DesktopSidebar', () => {
+describe('Navigation', () => {
   it('renders all navigation items as links', () => {
     render(
         <MemoryRouter>
-            <DesktopSidebar />
+            <Navigation />
         </MemoryRouter>
     )
 
@@ -24,7 +24,7 @@ describe('DesktopSidebar', () => {
   it('links to the configured paths', () => {
     render(
         <MemoryRouter>
-            <DesktopSidebar />
+            <Navigation />
         </MemoryRouter>
     )
 
@@ -38,7 +38,7 @@ describe('DesktopSidebar', () => {
   it('marks the current route as active', () => {
     render(
         <MemoryRouter initialEntries={['/hades/companion']}>
-            <DesktopSidebar />
+            <Navigation />
         </MemoryRouter>
     )
 
@@ -50,7 +50,7 @@ describe('DesktopSidebar', () => {
   it('marks Home as active when on the root path', () => {
     render(
         <MemoryRouter initialEntries={['/']}>
-            <DesktopSidebar />
+            <Navigation />
         </MemoryRouter>
     )
 

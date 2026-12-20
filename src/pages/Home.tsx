@@ -1,12 +1,12 @@
 import { useTranslation } from 'react-i18next';
 
 export function Home() {
-  const { t } = useTranslation('common');
+  const { t: tCommon } = useTranslation('common');
 
   return (
     <>
-      <h1>{t('app.name')}</h1>
-      <p>{t('app.description')}</p>
+      <h1>{tCommon('app.name')}</h1>
+      <p>{tCommon('app.description')}</p>
     </>
   )
 }
