@@ -1,7 +1,7 @@
-//Obsolete tests; most of these are now in Navigation.test.tsx
+//TODO Obsolete tests; most of these are now in Navigation.test.tsx
 //Still keeping the file around for now, will test mobile-specific behavior once getting to its implementation.
 
-/*import { describe, expect, it } from 'vitest'
+import { describe, expect, it } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import i18n from '../i18n'
@@ -49,4 +49,4 @@ describe('MobileHome', () => {
       screen.getByRole('link', { name: 'Home' }),
     ).toHaveAttribute('aria-current', 'page')
   })
-})*/
+})
