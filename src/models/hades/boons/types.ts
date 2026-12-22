@@ -1,4 +1,6 @@
-import type { BoonId } from '../../../constants/hades/boons'
+import type { ParseKeys } from 'i18next'
+
+import { Boons, type BoonId } from '../../../constants/hades/boons'
 
 export const CoreSlots = {
     ATTACK: 1,
@@ -10,35 +12,50 @@ export const CoreSlots = {
 
 type CoreSlotId = typeof CoreSlots[keyof typeof CoreSlots]
 
+type God = keyof typeof Boons
+
+type GodTranslationKey<G extends God> = Extract<
+    ParseKeys<'hades'>,
+    `boons.${Lowercase<G & string>}.${string}`
+>
+
+type EffectUnitTranslationKey = Extract<
+    ParseKeys<'hades'>,
+    `boons.units.${string}`
+>
+
 export const EffectUnitKeys = {
     Percent: 'boons.units.percent',
-} as const
+} as const satisfies Record<string, EffectUnitTranslationKey>
 
 type EffectUnitKey = typeof EffectUnitKeys[keyof typeof EffectUnitKeys]
 
-type Effect = {
-    readonly labelKey: string
-    readonly value: number | readonly [number, number] | string //string would also be a translation key
+type Effect<G extends God> = {
+    readonly labelKey: GodTranslationKey<G>
+    readonly value: number | readonly [number, number] | GodTranslationKey<G>
     readonly sign?: 1 | -1
     readonly unitKey?: EffectUnitKey
-    readonly annotationKey?: string
+    readonly annotationKey?: GodTranslationKey<G>
 }
 
 //TODO:
 //- implement a function for effect formatting (strings alone can't solve this independently of language)
-/*export*/ type BoonDefinition = {
+/*export*/ type BoonDefinition<G extends God> = {
     readonly id: BoonId
     readonly coreSlot?: CoreSlotId
-    readonly nameKey: string
-    readonly descriptionKey: string
-    readonly effects?: readonly Effect[]
+    readonly nameKey: GodTranslationKey<G>
+    readonly descriptionKey: GodTranslationKey<G>
+    readonly effects?: readonly Effect<G>[]
     readonly isPomable: boolean
     //readonly requires: Requirement | null //TODO
 }
 
 //used for matching both against the above BoonDefinition as well as against identity and completion of the IDs
-export type BoonDefinitions<T extends Record<string, BoonId>> = {
-    readonly [K in keyof T]: BoonDefinition & {
+export type BoonDefinitions<
+    T extends Record<string, BoonId>,
+    G extends God,
+> = {
+    readonly [K in keyof T]: BoonDefinition<G> & {
         readonly id: T[K]
     }
 }
@@ -52,6 +69,7 @@ export type Definitions<T extends Record<string, number>> = {
     }
 }
 
+//TODO probably add G extends God here to keep same integrity checks
 export type BoonDefinitions<T extends Record<string, BoonId>> = {
     [K in keyof T]: BoonDefinition & Definitions<T>[K]
 }

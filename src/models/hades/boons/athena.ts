@@ -16,5 +16,5 @@ export const AthenaBoons = {
         }],
         isPomable: true,
     },
-} as const satisfies Partial<BoonDefinitions<typeof Boons.Athena>>
-//as const satisfies BoonDefinitions<typeof Boons.Athena> //TODO replace with this (checks for the boons being all defined)
+} as const satisfies Partial<BoonDefinitions<typeof Boons.Athena, 'Athena'>>
+//as const satisfies BoonDefinitions<typeof Boons.Athena, 'Athena'> //TODO replace with this (checks for the boons being all defined)

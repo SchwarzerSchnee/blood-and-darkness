@@ -10,6 +10,9 @@
                 "description": "Your <strong>Attack</strong> is stronger, and can <strong>Deflect</strong>.",
                 "effectLabel": "Attack Damage: "
             }
+        },
+        "ares": {
+            "fakeValue": "for testing things"
         }
     }
 }
