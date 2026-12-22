@@ -1,3 +1,15 @@
 {
-    "underConstruction": "This page is under construction."
+    "underConstruction": "Page and app under construction. Here are all boons of Athena currently in the system:",
+    "boons": {
+        "units": {
+            "percent": "%"
+        },
+        "athena": {
+            "divineStrike": {
+                "name": "Divine Strike",
+                "description": "Your <strong>Attack</strong> is stronger, and can <strong>Deflect</strong>.",
+                "effectLabel": "Attack Damage: "
+            }
+        }
+    }
 }
