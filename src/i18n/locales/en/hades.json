@@ -9,6 +9,16 @@
                 "name": "Divine Strike",
                 "description": "Your <strong>Attack</strong> is stronger, and can <strong>Deflect</strong>.",
                 "effectLabel": "Attack Damage: "
+            },
+            "divineFlourish": {
+                "name": "Divine Flourish",
+                "description": "Your <strong>Special</strong> is strongr, and can <strong>Deflect</strong>.",
+                "effectLabel": "Special Damage: "
+            },
+            "phalanxShot": {
+                "name": "Phalanx Shot",
+                "description": "Your <strong>Cast</strong> damages foes in a small area, and can <strong>Deflect</strong>.",
+                "effectLabel": "Cast Damage: "
             }
         },
         "ares": {
