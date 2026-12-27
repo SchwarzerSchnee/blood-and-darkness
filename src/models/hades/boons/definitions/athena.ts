@@ -1,8 +1,8 @@
-import { Boons } from '../../../constants/hades/boons'
+import { Boons } from '../../../../constants/hades/boons'
 
-import { type BoonDefinitions, CoreSlots, EffectUnitKeys } from './types'
+import { type BoonDefinitions, CoreSlots, EffectUnitKeys } from '../types'
 
-export const AthenaBoons = {
+export const AthenaBoonDefinitions = {
     DIVINE_STRIKE: {
         id: Boons.Athena.DIVINE_STRIKE,
         coreSlot: CoreSlots.ATTACK,

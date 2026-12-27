@@ -38,6 +38,15 @@ type Effect<G extends God> = {
     readonly annotationKey?: GodTranslationKey<G>
 }
 
+//TODO review this:
+type BoonTranslationKey<
+    G extends God,
+    B extends string,
+> = Extract<
+    ParseKeys<'hades'>,
+    `boons.${Lowercase<G & string>}.${B}.${string}`
+>
+
 //TODO:
 //- implement a function for effect formatting (strings alone can't solve this independently of language)
 /*export*/ type BoonDefinition<G extends God> = {
