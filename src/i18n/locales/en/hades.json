@@ -37,6 +37,51 @@
                 "description": "Your <strong>Call</strong> briefly makes you <strong>Impervious</strong> and <strong>Deflect</strong> all attacks.",
                 "effectLabel": "Effect Duration: ",
                 "maxGaugeBonus": "Max Gauge Bonus: "
+            },
+            "holyShield": {
+                "name": "Holy Shield",
+                "description": "After you take damage, damage foes around you and briefly <strong>Deflect</Strong>.",
+                "effectLabel": "Revenge Damage: "
+            },
+            "bronzeSkin": {
+                "name": "Bronze Skin",
+                "description": "Resist damage from foes' attacks.",
+                "effectLabel": "Reduced Damage from Foes: "
+            },
+            "deathlessStand": {
+                "name": "Deathless Stand",
+                "description": "<strong>Death Defiance</strong> makes you <strong>Impervious</strong> longer. Replenish <strong>1</strong> use.",
+                "effectLabel": "Effect Duration: "
+            },
+            "lastStand": {
+                "name": "Last Stand",
+                "description": "<strong>Death Defiance</strong> restores more <health>health</health> than usual. Replenish <strong>1</strong> use.",
+                "effectLabel": "Bonus Restoration: "
+            },
+            "proudBearing": {
+                "name": "Proud Bearing",
+                "description": "You begin each <strong>Encounter</strong> with your <strong>God Gauge</strong> partly full.",
+                "effectLabel": "Starting Gauge: "
+            },
+            "sureFooting": {
+                "name": "Sure Footing",
+                "description": "Resist damage from <strong>Traps</strong>.",
+                "effectLabel": "Reduced Damage from Traps: "
+            },
+            "blindingFlash": {
+                "name": "Blinding Flash",
+                "description": "Your abilities that can <strong>Deflect</strong> also make foes <strong>Exposed</strong>.",
+                "effectLabel": "Bonus Backstab Damage: "
+            },
+            "brilliantRiposte": {
+                "name": "Brilliant Riposte",
+                "description": "When you <strong>Deflect</strong> attacks, it deals more damage.",
+                "effectLabel": "Deflect Damage: "
+            },
+            "divineProtection": {
+                "name": "Divine Protection",
+                "description": "You have a barrier that negates an instance of damage.",
+                "effectLabel": "Barrier Refresh Time: "
             }
         },
         "ares": {

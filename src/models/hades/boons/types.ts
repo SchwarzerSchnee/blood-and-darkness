@@ -58,6 +58,7 @@ type BoonTranslationKey<
     readonly descriptionKey: GodTranslationKey<G>
     readonly effects?: readonly Effect<G>[]
     readonly isPomable: boolean
+    readonly isSellable: boolean
     //readonly requires: Requirement | null //TODO
 }
 
