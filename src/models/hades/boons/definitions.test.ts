@@ -117,9 +117,13 @@ describe('BoonDefinitions', () => {
                 expect(boon.nameKey).toBe(`${base}.name`)
                 expect(boon.descriptionKey).toBe(`${base}.description`)
 
-                boon.effects?.forEach(effect => {
-                    expect(effect.labelKey).toBe(`${base}.effectLabel`)
-                })
+                const [effectLabel, maxGaugeBonus] = boon.effects ?? []
+                if (effectLabel) {
+                    expect(effectLabel.labelKey).toBe(`${base}.effectLabel`)
+                }
+                if (maxGaugeBonus) {
+                    expect(maxGaugeBonus.labelKey).toBe(`${base}.maxGaugeBonus`)
+                }
             }
         }
     })

@@ -26,6 +26,8 @@ type EffectUnitTranslationKey = Extract<
 
 export const EffectUnitKeys = {
     Percent: 'boons.units.percent',
+    Seconds: 'boons.units.seconds',
+    XDuration: 'boons.units.xDuration',
 } as const satisfies Record<string, EffectUnitTranslationKey>
 
 type EffectUnitKey = typeof EffectUnitKeys[keyof typeof EffectUnitKeys]

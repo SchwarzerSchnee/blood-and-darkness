@@ -2,7 +2,9 @@
     "underConstruction": "Page and app under construction. Here are all boons of Athena currently in the system:",
     "boons": {
         "units": {
-            "percent": "%"
+            "percent": "%",
+            "seconds": "Sec.",
+            "xDuration": "x Duration"
         },
         "athena": {
             "divineStrike": {
@@ -19,6 +21,22 @@
                 "name": "Phalanx Shot",
                 "description": "Your <strong>Cast</strong> damages foes in a small area, and can <strong>Deflect</strong>.",
                 "effectLabel": "Cast Damage: "
+            },
+            "phalanxFlare": {
+                "name": "Phalanx Flare",
+                "description": "Your <strong>Cast</strong> damages foes around you, and can <strong>Deflect</strong>.",
+                "effectLabel": "Blast Damage: "
+            },
+            "divineDash": {
+                "name": "Divine Dash",
+                "description": "Your <strong>Dash</strong> deals damage and can <strong>Deflect</strong>.",
+                "effectLabel": "Dash Damage: "
+            },
+            "athenasAid": {
+                "name": "Athena's Aid",
+                "description": "Your <strong>Call</strong> briefly makes you <strong>Impervious</strong> and <strong>Deflect</strong> all attacks.",
+                "effectLabel": "Effect Duration: ",
+                "maxGaugeBonus": "Max Gauge Bonus: "
             }
         },
         "ares": {

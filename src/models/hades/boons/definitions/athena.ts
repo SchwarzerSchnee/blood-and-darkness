@@ -39,6 +39,44 @@ export const AthenaBoonDefinitions = {
             value: [50, 85],
         }],
         isPomable: true,
-    }
+    },
+    PHALANX_FLARE: {
+        id: Boons.Athena.PHALANX_FLARE,
+        coreSlot: CoreSlots.CAST,
+        nameKey: 'boons.athena.phalanxFlare.name',
+        descriptionKey: 'boons.athena.phalanxFlare.description',
+        effects: [{
+            labelKey: 'boons.athena.phalanxFlare.effectLabel',
+            value: [50, 80],
+        }],
+        isPomable: true,
+    },
+    DIVINE_DASH: {
+        id: Boons.Athena.DIVINE_DASH,
+        coreSlot: CoreSlots.DASH,
+        nameKey: 'boons.athena.divineDash.name',
+        descriptionKey: 'boons.athena.divineDash.description',
+        effects: [{
+            labelKey: 'boons.athena.divineDash.effectLabel',
+            value: 10
+        }],
+        isPomable: true,
+    },
+    ATHENAS_AID: {
+        id: Boons.Athena.ATHENAS_AID,
+        coreSlot: CoreSlots.CALL,
+        nameKey: 'boons.athena.athenasAid.name',
+        descriptionKey: 'boons.athena.athenasAid.description',
+        effects: [{
+            labelKey: 'boons.athena.athenasAid.effectLabel',
+            value: 1.5,
+            unitKey: EffectUnitKeys.Seconds,
+        }, {
+            labelKey: 'boons.athena.athenasAid.maxGaugeBonus',
+            value: 6,
+            unitKey: EffectUnitKeys.XDuration,
+        }],
+        isPomable: true,
+    },
 } as const satisfies Partial<BoonDefinitions<typeof Boons.Athena, 'Athena'>>
 //as const satisfies BoonDefinitions<typeof Boons.Athena, 'Athena'> //TODO replace with this (checks for the boons being all defined)
