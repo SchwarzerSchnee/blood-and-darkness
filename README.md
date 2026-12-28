@@ -2,6 +2,7 @@
 An interactive tool to support your decision making in Hades / Hades II runs. This project is actively under development. Features and roadmap are subject to change.
 
 [View page (main)](https://blood-and-darkness.sweat-and-tears.workers.dev/)
+
 [View page (dev)](https://dev-blood-and-darkness.sweat-and-tears.workers.dev/)
 
 ## Development History
@@ -37,43 +38,47 @@ An interactive tool to support your decision making in Hades / Hades II runs. Th
 - introduce definitions and logic for duo boons, with Athena's and Ares's Merciful End as the first one supported
   - add Ares's own boons to the app along the way (2/9)
 
-#### (PLANNED) Iteration 5: Artemis and Weapon Aspects
+#### (PLANNED) Iteration 5: Hermes and Mirror of Night
+- add relevant (or possibly all) settings of the Mirror of Night to the app, including:
+  - user-selectable configuration
+  - internal logic to tie these settings together with boon requirements
+- add Hermes and his boons to the app (3/9)
+  - some of them depend on Mirror settings, so it's the perfect fit
+
+#### (PLANNED) Iteration 6: Wrapping Up
+- add Zeus, Poseidon, Aphrodite, Artemis, Dionysus, Demeter, their boons and all missing duo boons to the app (9/9)
+- officially release the app to the public, collect feedback and ideas
+
+## Future Work
+### For Milestone 2+
+- whatever general UI refinements might come up
 - implement definitions and logic for weapon aspects and their relationships to boons (mostly Beowulf's Cast vs. common Cast)
 - add weapon aspect selection to the first game's main page
+- add Daedalus Hammer enchantments and their offering requirements
 - figure out a concept for storing settings and possibly state
   - saving settings per aspect as an expectable use case is a good start
   - locally for now, possibly remotely later (not within this milestone)
   - repository pattern
   - maybe text-based export/import?
-- add Artemis and her boons to the app (3/9)
-
-#### (PLANNED) Iteration 6: Hermes and Mirror of Night
-- add relevant (or possibly all) settings of the Mirror of Night to the app, including:
-  - user-selectable configuration
-  - persistence tied to weapon aspect in local storage
-  - internal logic to tie these settings together with boon requirements
-- add Hermes and his boons to the app (4/9)
-  - some of them depend on Mirror settings, so it's the perfect fit
-
-#### (PLANNED) Iteration 7: Dionysus and Pact of Punishment
 - assuming that a good system for storing the full Mirror is in place, extend it with the full Pact
   - this is entirely for user convenience, because different weapons/aspects might want different setups and the game itself lacks a way to save them
-- add Dionysus and his boons to the app (5/9)
+- smart duo-boon matrix, will show:
+  - what duo boons are in the pool
+  - what (duo boons) can be offered immediately
+  - what can be offered eventually by fulfilling requirements (with marking the gods that can fill gaps)
+  - what can't be fulfilled unless a core boon is exchanged
+  - only gods in pool (usually up to 4, but higher numbers are possible in some ways) to remove clutter (possibly use boon data page or a condensed version of it to preview duo boons with unpicked gods)
+- implement marking/favoriting of boons (or in-universe: forget-me-nots?)
+  - once again tie it to weapon aspects
+  - marked boons or unfulfilled requirements should appear at the top of the boon picker or be otherwise highlighted
+  - gods holding those boons can be highlighted at different levels too (for help with door selection)
+- figure out what to do with Chaos (mostly has no interactions with other effects as far as requirements go, so Chaos support within the app is ultimately nice-to-have)
 
-#### (PLANNED) Iteration 8: Zeus and Duo Boons Matrix
-- implement smart visualization of duo-boon availability to the first game's main page
-- add Zeus and his boons to the app (6/9)
-  - add all missing duo boons that will be covering all available pairs of gods as of now
-
-#### (PLANNED) Iteration 9: Wrapping Up
-- add Poseidon, Aphrodite, Demeter, their boons and all missing duo boons to the app (9/9)
-- release version 1.0.0 to the public
-
-## Future Work
-### Should-haves
+### For Later
+#### Should-haves
 - full support for the equivalent user stories in Hades II, including that game's unique features
-- UI refinements based on user feedback
-### Nice-to-haves
+- more UI refinements based on user feedback
+#### Nice-to-haves
 - backend for user accounts and online storage
 - storing and sharing of entire runs
 - interactive analysis of (core) boons with weapon aspects and/or some basic guides
