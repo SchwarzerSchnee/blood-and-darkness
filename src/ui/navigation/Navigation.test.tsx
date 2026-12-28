@@ -1,10 +1,26 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest'
 import { render, screen, } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import i18n from '../i18n'
 
-import { navigationItems } from '../navigation/items'
+import { navigationItems } from './items'
 import { Navigation } from './Navigation'
+
+beforeEach(() => {
+    //Assume we are on desktop for these tests; unique mobile behavior will be tested in MobileHome.test.tsx
+    vi.stubGlobal(
+      'matchMedia',
+      vi.fn().mockReturnValue({
+        matches: false,
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+      }),
+    )
+})
+
+afterEach(() => {
+    vi.unstubAllGlobals()
+})
 
 describe('Navigation', () => {
   it('renders all navigation items as links', () => {
@@ -43,7 +59,7 @@ describe('Navigation', () => {
     )
 
     expect(
-        screen.getByRole('link', {name: 'Hades'}),
+        screen.getByRole('link', {name: 'Companion'}),
     ).toHaveAttribute('aria-current', 'page')
   })
 
