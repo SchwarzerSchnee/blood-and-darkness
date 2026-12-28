@@ -51,6 +51,10 @@ type BoonDefinition<G extends God> = {
     //readonly requires: Requirement | null //TODO
 }
 
+export type AnyBoonDefinition = {
+    [G in God]: BoonDefinition<G>
+}[God]
+
 //used for matching both against the above BoonDefinition as well as against identity and completion of the IDs
 export type BoonDefinitions<
     T extends Record<string, BoonId>,
