@@ -12,6 +12,7 @@ export default defineConfig({
     coverage: {
       enabled: true,
       reporter: ['text', 'html'],
+      reportOnFailure: true,
       include: ['src/**/*.{ts,tsx}'],
       exclude: ['src/test/**'],
     },

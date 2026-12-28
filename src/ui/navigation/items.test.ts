@@ -6,6 +6,8 @@ describe('navigationItems', () => {
     expect(navigationItems[0]).toEqual({
       label: 'navigation.home',
       path: '/',
+      category: 'home',
+      isCategoryHeader: true,
     })
   })
 

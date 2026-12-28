@@ -1,7 +1,10 @@
 import { Navigate, Route, Routes } from 'react-router'
 import { ResponsiveLayout } from './ui/layout/ResponsiveLayout'
 import { ResponsiveHome } from './ui/pages/ResponsiveHome'
+
 import { HadesCompanion } from './ui/pages/hades/Companion'
+import { HadesBoons } from './ui/pages/hades/Boons'
+
 import { Hades2Companion } from './ui/pages/hades2/Companion'
 
 export default function App() {
@@ -10,6 +13,7 @@ export default function App() {
       <Route element={<ResponsiveLayout />}>
         <Route index element={<ResponsiveHome />} />
         <Route path='hades/companion' element={<HadesCompanion />} />
+        <Route path='hades/boons' element={<HadesBoons />} />
         <Route path='hades2/companion' element={<Hades2Companion />} />
       </Route>
 

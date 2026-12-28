@@ -1,7 +1,23 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest'
 import { render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import { DesktopLayout } from './DesktopLayout'
+
+beforeEach(() => {
+  //mocks desktop behavior
+    vi.stubGlobal(
+      'matchMedia',
+      vi.fn().mockReturnValue({
+        matches: false,
+        addEventListener: vi.fn(),
+        removeEventListener: vi.fn(),
+      }),
+    )
+})
+
+afterEach(() => {
+  vi.unstubAllGlobals()
+})
 
 describe('DesktopLayout', () => {
   it('renders the desktop navigation', () => {
