@@ -1,7 +1,7 @@
 import { useTranslation, Trans } from 'react-i18next';
 
-import { Boons, boonToString } from '../../constants/hades/boons'
-import { AthenaBoonDefinitions } from '../../models/hades/boons/definitions/athena';
+import { Boons, boonToString } from '../../../domain/constants/hades/boons'
+import { AthenaBoonDefinitions } from '../../../domain/models/hades/boons/definitions/athena';
 
 export function HadesCompanion() {
   const { t: tCommon } = useTranslation('common');

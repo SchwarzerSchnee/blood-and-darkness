@@ -1,4 +1,4 @@
-import { useIsMobile } from '../app/useIsMobile'
+import { useIsMobile } from '../hooks/useIsMobile'
 import { Home } from './Home'
 import { MobileHome } from './MobileHome'
 

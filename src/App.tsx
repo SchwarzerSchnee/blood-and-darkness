@@ -1,8 +1,8 @@
 import { Navigate, Route, Routes } from 'react-router'
-import { ResponsiveLayout } from './layout/ResponsiveLayout'
-import { ResponsiveHome } from './pages/ResponsiveHome'
-import { HadesCompanion } from './pages/hades/Companion'
-import { Hades2Companion } from './pages/hades2/Companion'
+import { ResponsiveLayout } from './ui/layout/ResponsiveLayout'
+import { ResponsiveHome } from './ui/pages/ResponsiveHome'
+import { HadesCompanion } from './ui/pages/hades/Companion'
+import { Hades2Companion } from './ui/pages/hades2/Companion'
 
 export default function App() {
   return (

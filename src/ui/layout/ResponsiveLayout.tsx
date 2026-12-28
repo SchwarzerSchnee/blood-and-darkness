@@ -1,5 +1,5 @@
 import { Outlet } from 'react-router'
-import { useIsMobile } from '../app/useIsMobile'
+import { useIsMobile } from '../hooks/useIsMobile'
 import { DesktopLayout } from './DesktopLayout'
 import { MobileLayout } from './MobileLayout'
 

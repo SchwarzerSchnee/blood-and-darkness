@@ -3,7 +3,7 @@ import { render, screen, } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import i18n from '../i18n'
 
-import { navigationItems } from '../navigation/items'
+import { navigationItems } from './items'
 import { Navigation } from './Navigation'
 
 describe('Navigation', () => {
