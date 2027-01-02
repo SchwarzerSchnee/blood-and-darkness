@@ -1,19 +1,23 @@
+import { Zeus } from './zeus'
+import { Poseidon } from './poseidon'
 import { Athena } from './athena'
+import { Aphrodite } from './aphrodite'
+import { Artemis } from './artemis'
 import { Ares } from './ares'
+import { Dionysus } from './dionysus'
+import { Hermes } from './hermes'
+import { Demeter } from './demeter'
 
-/* TODO:
-Zeus 100+
-Poseidon 200+
-Aprodite 400+
-Artemis 500+
-Ares 600+
-Dionysus 700+
-Hermes 800+
-Demeter 900+
-*/
 export const Boons = {
-    Athena, // 300+
-    Ares
+    Zeus,
+    Poseidon,
+    Athena,
+    Aphrodite,
+    Artemis,
+    Ares,
+    Dionysus,
+    Hermes,
+    Demeter,
 } as const
 
 export type BoonId = {
