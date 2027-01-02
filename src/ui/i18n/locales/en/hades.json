@@ -2,9 +2,10 @@
     "underConstruction": "Under construction. This will Soon™ become the complex page where you can pick and track boons during a Hades playthrough.",
     "boons": {
         "units": {
-            "percent": "%",
-            "seconds": "Sec.",
-            "xDuration": "x Duration"
+            "percent": "{{value}}%",
+            "percentPositive": "+{{value}}%",
+            "seconds": "{{value}} Sec.",
+            "xDuration": "{{value}}x Duration"
         },
         "zeus": {},
         "poseidon": {},
@@ -42,7 +43,7 @@
             },
             "holyShield": {
                 "name": "Holy Shield",
-                "description": "After you take damage, damage foes around you and briefly <strong>Deflect</Strong>.",
+                "description": "After you take damage, damage foes around you and briefly <strong>Deflect</strong>.",
                 "effectLabel": "Revenge Damage: "
             },
             "bronzeSkin": {

@@ -8,10 +8,6 @@ type GodName<G extends GodId> = {
     [K in keyof typeof Gods]: typeof Gods[K] extends G ? K : never
 }[keyof typeof Gods]
 
-/*type GodTranslationKey<G extends God> = Extract<
-    ParseKeys<'hades'>,
-    `boons.${Lowercase<G & string>}.${string}`
->*/
 type GodTranslationKey<G extends GodId> = Extract<
     ParseKeys<'hades'>,
     `boons.${Lowercase<GodName<G> & string>}.${string}`
@@ -24,6 +20,7 @@ type EffectUnitTranslationKey = Extract<
 
 export const EffectUnitKeys = {
     Percent: 'boons.units.percent',
+    PercentPositive: 'boons.units.percentPositive',
     Seconds: 'boons.units.seconds',
     XDuration: 'boons.units.xDuration',
 } as const satisfies Record<string, EffectUnitTranslationKey>
@@ -33,7 +30,6 @@ type EffectUnitKey = typeof EffectUnitKeys[keyof typeof EffectUnitKeys]
 type Effect<G extends GodId> = {
     readonly labelKey: GodTranslationKey<G>
     readonly value: number | readonly [number, number] | GodTranslationKey<G>
-    readonly sign?: 1 | -1
     readonly unitKey?: EffectUnitKey
     readonly annotationKey?: GodTranslationKey<G>
 }

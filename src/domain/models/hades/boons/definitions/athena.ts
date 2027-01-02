@@ -13,8 +13,7 @@ export const AthenaBoonDefinitions = {
         effects: [{
             labelKey: 'boons.athena.divineStrike.effectLabel',
             value: 40,
-            sign: 1,
-            unitKey: EffectUnitKeys.Percent,
+            unitKey: EffectUnitKeys.PercentPositive,
         }],
         isPomable: true,
         isSellable: true,
@@ -27,8 +26,7 @@ export const AthenaBoonDefinitions = {
         effects: [{
             labelKey: 'boons.athena.divineFlourish.effectLabel',
             value: 60,
-            sign: 1,
-            unitKey: EffectUnitKeys.Percent,
+            unitKey: EffectUnitKeys.PercentPositive,
         }],
         isPomable: true,
         isSellable: true,
@@ -104,8 +102,7 @@ export const AthenaBoonDefinitions = {
         effects: [{
             labelKey: 'boons.athena.bronzeSkin.effectLabel',
             value: 5,
-            sign: 1,
-            unitKey: EffectUnitKeys.Percent
+            unitKey: EffectUnitKeys.PercentPositive,
         }],
         isPomable: true,
         isSellable: true,
@@ -129,8 +126,7 @@ export const AthenaBoonDefinitions = {
         effects: [{
             labelKey: 'boons.athena.lastStand.effectLabel',
             value: 10,
-            sign: 1,
-            unitKey: EffectUnitKeys.Percent,
+            unitKey: EffectUnitKeys.PercentPositive,
         }],
         isPomable: false,
         isSellable: false,
@@ -154,8 +150,7 @@ export const AthenaBoonDefinitions = {
         effects: [{
             labelKey: 'boons.athena.sureFooting.effectLabel',
             value: 60,
-            sign: 1,
-            unitKey: EffectUnitKeys.Percent,
+            unitKey: EffectUnitKeys.PercentPositive,
         }],
         isPomable: false,
         isSellable: true,
@@ -167,8 +162,7 @@ export const AthenaBoonDefinitions = {
         effects: [{
             labelKey: 'boons.athena.blindingFlash.effectLabel',
             value: 50,
-            sign: 1,
-            unitKey: EffectUnitKeys.Percent,
+            unitKey: EffectUnitKeys.PercentPositive,
         }],
         isPomable: true,
         isSellable: true,
@@ -180,8 +174,7 @@ export const AthenaBoonDefinitions = {
         effects: [{
             labelKey: 'boons.athena.brilliantRiposte.effectLabel',
             value: 80,
-            sign: 1,
-            unitKey: EffectUnitKeys.Percent,
+            unitKey: EffectUnitKeys.PercentPositive,
         }],
         isPomable: true,
         isSellable: true,
