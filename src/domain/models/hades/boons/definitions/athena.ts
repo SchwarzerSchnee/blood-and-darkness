@@ -1,6 +1,8 @@
+import { Gods } from '../../../../constants/hades/gods'
 import { Boons } from '../../../../constants/hades/boons'
+import { CoreSlots } from '../../../../constants/hades/coreSlots'
 
-import { type BoonDefinitions, CoreSlots, EffectUnitKeys } from '../types'
+import { type BoonDefinitions, EffectUnitKeys } from '../types'
 
 export const AthenaBoonDefinitions = {
     DIVINE_STRIKE: {
@@ -196,6 +198,6 @@ export const AthenaBoonDefinitions = {
         isPomable: false,
         isSellable: true,
     },
-} as const satisfies BoonDefinitions<typeof Boons.Athena, 'Athena'>
-//as const satisfies Partial<BoonDefinitions<typeof Boons.Athena, 'Athena'>>
-//as const satisfies BoonDefinitions<typeof Boons.Athena, 'Athena'>
+} as const satisfies BoonDefinitions<typeof Boons.Athena, typeof Gods.ATHENA>
+//as const satisfies Partial<BoonDefinitions<typeof Boons.Athena, typeof Gods.ATHENA>>
+//as const satisfies BoonDefinitions<typeof Boons.Athena, typeof Gods.ATHENA>

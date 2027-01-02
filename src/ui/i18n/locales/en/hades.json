@@ -6,6 +6,8 @@
             "seconds": "Sec.",
             "xDuration": "x Duration"
         },
+        "zeus": {},
+        "poseidon": {},
         "athena": {
             "divineStrike": {
                 "name": "Divine Strike",
@@ -84,8 +86,13 @@
                 "effectLabel": "Barrier Refresh Time: "
             }
         },
+        "aphrodite": {},
+        "artemis": {},
         "ares": {
             "fakeValue": "for testing things"
-        }
+        },
+        "dionysus": {},
+        "hermes": {},
+        "demeter": {}
     }
 }

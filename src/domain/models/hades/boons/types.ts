@@ -1,22 +1,20 @@
 import type { ParseKeys } from 'i18next'
 
-import { Boons, type BoonId } from '../../../constants/hades/boons'
+import { Gods, type GodId } from '../../../constants/hades/gods'
+import type { BoonId } from '../../../constants/hades/boons'
+import type { CoreSlotId } from '../../../constants/hades/coreSlots'
 
-export const CoreSlots = {
-    ATTACK: 1,
-    SPECIAL: 2,
-    CAST: 3,
-    DASH: 4,
-    CALL: 5,
-} as const
+type GodName<G extends GodId> = {
+    [K in keyof typeof Gods]: typeof Gods[K] extends G ? K : never
+}[keyof typeof Gods]
 
-type CoreSlotId = typeof CoreSlots[keyof typeof CoreSlots]
-
-type God = keyof typeof Boons
-
-type GodTranslationKey<G extends God> = Extract<
+/*type GodTranslationKey<G extends God> = Extract<
     ParseKeys<'hades'>,
     `boons.${Lowercase<G & string>}.${string}`
+>*/
+type GodTranslationKey<G extends GodId> = Extract<
+    ParseKeys<'hades'>,
+    `boons.${Lowercase<GodName<G> & string>}.${string}`
 >
 
 type EffectUnitTranslationKey = Extract<
@@ -32,7 +30,7 @@ export const EffectUnitKeys = {
 
 type EffectUnitKey = typeof EffectUnitKeys[keyof typeof EffectUnitKeys]
 
-type Effect<G extends God> = {
+type Effect<G extends GodId> = {
     readonly labelKey: GodTranslationKey<G>
     readonly value: number | readonly [number, number] | GodTranslationKey<G>
     readonly sign?: 1 | -1
@@ -40,7 +38,7 @@ type Effect<G extends God> = {
     readonly annotationKey?: GodTranslationKey<G>
 }
 
-type BoonDefinition<G extends God> = {
+type BoonDefinition<G extends GodId> = {
     readonly id: BoonId
     readonly coreSlot?: CoreSlotId
     readonly nameKey: GodTranslationKey<G>
@@ -52,13 +50,13 @@ type BoonDefinition<G extends God> = {
 }
 
 export type AnyBoonDefinition = {
-    [G in God]: BoonDefinition<G>
-}[God]
+    [G in GodId]: BoonDefinition<G>
+}[GodId]
 
 //used for matching both against the above BoonDefinition as well as against identity and completion of the IDs
 export type BoonDefinitions<
     T extends Record<string, BoonId>,
-    G extends God,
+    G extends GodId,
 > = {
     readonly [K in keyof T]: BoonDefinition<G> & {
         readonly id: T[K]
